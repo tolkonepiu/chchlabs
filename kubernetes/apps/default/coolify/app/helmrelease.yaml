@@ -58,7 +58,7 @@ spec:
           app:
             image:
               repository: ghcr.io/coollabsio/coolify
-              tag: 4.7.9@sha256:95c53df95dad3052e7ce5cdd72256f042497939706399084f4da772a378b1646
+              tag: 4.7.10@sha256:3fa2d560cb41a1761c1dc3ad2ef83f0171993041e3609a9369dda9bc381094f0
             envFrom:
               - secretRef:
                   name: coolify-secret
