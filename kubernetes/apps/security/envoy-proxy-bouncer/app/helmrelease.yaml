@@ -25,9 +25,6 @@ spec:
   values:
     fullnameOverride: envoy-proxy-bouncer
     replicaCount: 2
-    image:
-      repository: ghcr.io/kdwils/envoy-proxy-bouncer
-      tag: v0.8.4@sha256:3c7ff986f04c5f1739989463d2e9553f0e7163f9a55d02d240ed6e794e4078f0
     resources:
       requests:
         cpu: 50m
