@@ -139,7 +139,7 @@ spec:
           s3-gateway:
             image:
               repository: ghcr.io/nginx/nginx-s3-gateway/nginx-oss-s3-gateway
-              tag: latest@sha256:f0d9fe2732fc1f069d57cd3b9c2295cc99db08f17ab3f787588d6afac2b4723a
+              tag: latest@sha256:2d564e3122a830925999497525e81b5c7940adf29d7aed13ca61e87d66bb1b55
             env:
               AWS_ACCESS_KEY_ID:
                 valueFrom:
