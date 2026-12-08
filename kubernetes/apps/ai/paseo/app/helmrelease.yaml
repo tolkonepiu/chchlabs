@@ -29,7 +29,7 @@ spec:
           app:
             image:
               repository: ghcr.io/getpaseo/paseo
-              tag: 0.20.0@sha256:9c6a922b871cbc3959281c67ef0a28f105429c7ea7129be25f35092285e2d1c7
+              tag: 0.20.2@sha256:476e4053bd34b5a68134b5b0c17230585a54fa469237454d53ea205b03af092e
             env:
               PASEO_LISTEN: 0.0.0.0:6767
               PASEO_WEB_UI_ENABLED: "true"
