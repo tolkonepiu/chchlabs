@@ -9,6 +9,6 @@ spec:
     mediaType: application/vnd.cncf.helm.chart.content.v1.tar+gzip
     operation: copy
   ref:
-    tag: 16.2.2
-    digest: sha256:7b0eb7ccdf20b5f7ecf6b93bd2565d2bfaef089b6e11c023fa2a9d47ac331c2e
+    tag: 17.0.0
+    digest: sha256:a9468af53a986b7d99152699eb0c37663043a38c6908b223ce8845d81997cbd1
   url: oci://ghcr.io/semaphoreui/charts/semaphore
