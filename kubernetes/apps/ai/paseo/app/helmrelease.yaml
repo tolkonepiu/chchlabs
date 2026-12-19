@@ -200,7 +200,7 @@ spec:
           app:
             image:
               repository: ghcr.io/getpaseo/paseo-relay
-              tag: latest@sha256:36820d87bb62c27b1ea64094c40731ca1d6edbf67be602ca7e0de14dca0abb0a
+              tag: latest@sha256:18d97661a1d3c90dab2d5d1ea50d0cecd687707829bbefdaa9b3289dfbd11395
             env:
               PASEO_RELAY_HOST: 0.0.0.0
               PASEO_RELAY_PORT: "4000"
