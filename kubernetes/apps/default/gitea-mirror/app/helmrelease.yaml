@@ -20,7 +20,7 @@ spec:
           app:
             image:
               repository: ghcr.io/raylabshq/gitea-mirror
-              tag: v3.87.0@sha256:e0f197b13c52a6877e8abefe5ed29d1631852ce21228aefe8da5435e8fa46c91
+              tag: v3.92.1@sha256:a20d2a4b746d90b55d9ffb65c1c6a0bc655c3293d3789446f0bcc20ab89e1477
             envFrom:
               - secretRef:
                   name: gitea-mirror-secret
